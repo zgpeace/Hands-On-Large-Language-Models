@@ -1,6 +1,6 @@
 # 大语言模型实战（Hands-On Large Language Models）
 
-[English](README.md) · [项目梳理](项目梳理.md) · [安装指南](.setup/README.cn.md) · [Mac 依赖适配](.setup/macos.cn.md) · [拓展阅读](bonus/README.cn.md)
+[English](README.md) · [得到电子书《图解大模型》](https://www.dedao.cn/ebook/detail?id=bODoM61kAj9Rql84gzG5nVNZopXKY3DqZPAwJLrBmEDv2QPMOyx7a6e1dbPQj2Zd) · [第 1 章学习博客](https://zgpeace.github.io/articles/llm-01/) · [项目梳理](项目梳理.md) · [安装指南](.setup/README.cn.md) · [Mac 依赖适配](.setup/macos.cn.md) · [拓展阅读](bonus/README.cn.md)
 
 <a href="https://www.linkedin.com/in/jalammar/"><img alt="关注 Jay" src="https://img.shields.io/badge/Follow%20Jay-blue.svg?logo=linkedin"></a>
 <a href="https://www.linkedin.com/in/mgrootendorst/"><img alt="关注 Maarten" src="https://img.shields.io/badge/Follow%20Maarten-blue.svg?logo=linkedin"></a>
@@ -18,6 +18,7 @@
 
 你可以通过以下渠道获取本书。
 
+* [得到电子书《图解大模型：生成式 AI 原理与实战》](https://www.dedao.cn/ebook/detail?id=bODoM61kAj9Rql84gzG5nVNZopXKY3DqZPAwJLrBmEDv2QPMOyx7a6e1dbPQj2Zd)
 * [Amazon](https://www.amazon.com/Hands-Large-Language-Models-Understanding/dp/1098150961)
 * [Shroff Publishers（印度）](https://www.shroffpublishers.com/books/computer-science/large-language-models/9789355425522/)
 * [O'Reilly](https://www.oreilly.com/library/view/hands-on-large-language/9781098150952/)

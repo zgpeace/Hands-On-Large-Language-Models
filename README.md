@@ -1,6 +1,6 @@
 ﻿# Hands-On Large Language Models
 
-[简体中文](README.cn.md)
+[简体中文](README.cn.md) · [Chinese edition on Dedao · 《图解大模型》](https://www.dedao.cn/ebook/detail?id=bODoM61kAj9Rql84gzG5nVNZopXKY3DqZPAwJLrBmEDv2QPMOyx7a6e1dbPQj2Zd) · [Chapter 1 study notes](https://zgpeace.github.io/articles/llm-01/)
 
 <a href="https://www.linkedin.com/in/jalammar/"><img src="https://img.shields.io/badge/Follow%20Jay-blue.svg?logo=linkedin"></a>
 <a href="https://www.linkedin.com/in/mgrootendorst/"><img src="https://img.shields.io/badge/Follow%20Maarten-blue.svg?logo=linkedin"></a>
@@ -18,6 +18,7 @@ Through the visually educational nature of this book and with **almost 300 custo
 
 The book is available on:
 
+* [Dedao – Chinese ebook: 《图解大模型：生成式 AI 原理与实战》](https://www.dedao.cn/ebook/detail?id=bODoM61kAj9Rql84gzG5nVNZopXKY3DqZPAwJLrBmEDv2QPMOyx7a6e1dbPQj2Zd)
 * [Amazon](https://www.amazon.com/Hands-Large-Language-Models-Understanding/dp/1098150961)
 * [Shroff Publishers (India)](https://www.shroffpublishers.com/books/computer-science/large-language-models/9789355425522/)
 * [O'Reilly](https://www.oreilly.com/library/view/hands-on-large-language/9781098150952/)
