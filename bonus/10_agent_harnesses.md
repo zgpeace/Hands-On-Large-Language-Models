@@ -1,5 +1,7 @@
 # [A Visual Guide to Agent Harnesses](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses) (Extends Chapters 7 and 8)
 
+[简体中文](10_agent_harnesses.cn.md)
+
 In Chapters 7 and 8, we show how to extend LLMs with tools, memory, and reasoning loops like Reason and Act (ReAct). Building on those foundations and [A Visual Guide to LLM Agents](9_agents.md), a natural next question arises: what turns a raw LLM into a full production coding agent or personal assistant?
 
 [A Visual Guide to Agent Harnesses](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses) explores the boundary between the **model weights** (the stateless LLM itself) and the **agent harness** (everything around the model that constructs prompts, executes tools, manages sessions, and enforces guardrails).

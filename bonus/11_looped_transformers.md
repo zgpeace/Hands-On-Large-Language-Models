@@ -1,5 +1,7 @@
 # [A Visual Guide to Looped Transformers](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-looped-transformers) (Extends Chapters 3 and 12)
 
+[简体中文](11_looped_transformers.cn.md)
+
 In Chapter 3, we look inside standard decoder-only Transformer LLMs, where tokens flow once through a stack of unique decoder layers, each with its own weights. Traditionally, scaling LLM performance meant either stacking more unique layers (requiring more VRAM) or generating longer reasoning chains at test time.
 
 [A Visual Guide to Looped Transformers](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-looped-transformers) explores a third approach through over 30 custom visuals: instead of passing tokens through unique layers only once, a looped transformer splits its stack into a **Prelude**, a looped **Core** that repeats multiple times using shared weights, and a **Coda**.
